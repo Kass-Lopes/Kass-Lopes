@@ -9,7 +9,7 @@
 - **Linguagens:** JavaScript (ES6+) / TypeScript
 
 #### **Backend**
-- **Frameworks & Runtimes:** Node.js / NestJS / Golang
+- **Frameworks & Runtimes:** Node.js / NestJS / Java / Golang (básico)
 - **ORM:** Prisma
 
 #### **Banco de Dados**
@@ -18,7 +18,6 @@
 
 ### 📫 Conecte-se Comigo
 
-- **GitHub:** [github.com/Kass-Lopes](https://github.com/Kass-Lopes)
 - **E-mail:** [augusto.k.lopes@outlook.pt](mailto:augusto.k.lopes@outlook.pt)
 
 ---
